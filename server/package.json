@@ -5,9 +5,9 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "tsx watch --import ./src/instrument.ts src/server.ts",
-    "build": "tsc",
-    "start": "node --import ./dist/instrument.js dist/server.js",
+    "dev": "node init && tsx watch --import ./src/instrument.ts src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node --import ./dist/instrument.js dist/server.js",
     "seed:admin": "node dist/scripts/seedAdmin.js",
     "seed:admin:dev": "tsx src/scripts/seedAdmin.ts"
   },
